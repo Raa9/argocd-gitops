@@ -1,0 +1,25 @@
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+
+metadata:
+  name: nginx
+  namespace: argocd
+
+spec:
+  project: app-project
+
+  source:
+    repoURL: https://github.com/Raa9/argocd-nginx-gitops.git
+    targetRevision: main
+    path: app_of_apps/apps/manifests/nginx_manifests
+
+  destination:
+    server: https://kubernetes.default.svc
+    namespace: app-projects
+
+  syncPolicy:
+    automated:                   # Enable automated sync
+      prune: true                 # Delete resources removed from Git
+      selfHeal: true   
+    syncOptions:
+      - CreateNamespace=true
