@@ -9,7 +9,7 @@ spec:
   project: app-project
   
   source:
-    repoURL: https://github.com/Raa9/argocd-nginx-gitops.git # Repo containing child apps(that you have forked and cloned earlier)
+    repoURL: https://github.com/Raa9/argocd-gitops.git # Repo containing child apps(that you have forked and cloned earlier)
     targetRevision: main
     path: app_of_apps/apps/manifests/apache_manifests   # path of Apache app in `argocd-demos` repo
   
