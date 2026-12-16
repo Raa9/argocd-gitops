@@ -8,7 +8,9 @@ spec:
   source:
     repoURL: https://github.com/Raa9/argocd-gitops.git  # Repo containing child apps
     targetRevision: main        # Git branch to track
-    path: app_of_apps/apps/argocd   # Path where child app manifests are stored
+    path: app_of_apps/apps/argocd 
+    directory:
+    recurse: true    
   destination:
     server: https://kubernetes.default.svc  # Deploying inside the same cluster
     namespace: argocd             # Applications (CRDs) must live in argocd namespace
