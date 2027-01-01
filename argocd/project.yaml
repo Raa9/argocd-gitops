@@ -9,7 +9,7 @@ spec:
   description: Nginx GitOps Project
 
   sourceRepos:
-    - https://github.com/Raa9/argocd-nginx-gitops.git
+    - https://github.com/Raa9/argocd-gitops.git
 
   destinations:
     - namespace: nginx-gitops
