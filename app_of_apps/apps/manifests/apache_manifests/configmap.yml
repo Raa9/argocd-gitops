@@ -10,7 +10,7 @@ data:
      <!DOCTYPE html>
     <html>
     <head>
-      <title>hello from nginx</title>
+      <title>hello from apache</title>
     </head>
     <body>
       <h1>Welcome to Rahul's GitOps Project!</h1>
