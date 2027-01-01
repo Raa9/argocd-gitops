@@ -9,7 +9,7 @@ spec:
   project: nginx-project
 
   source:
-    repoURL: https://github.com/Raa9/argocd-nginx-gitops.git
+    repoURL: https://github.com/Raa9/argocd-gitops.git
     targetRevision: main
     path: manifests
 
